@@ -2,7 +2,7 @@
 
 A React and Vite website for Vinyl-Fencing.ca. The site is configured for GitHub Pages at:
 
-<https://alisajjad57.github.io/Vinyl-Fencing/>
+<https://alisajjad57.github.io/vinyl-fencing/>
 
 ## Requirements
 
@@ -29,7 +29,7 @@ The production site is generated in `dist/`.
 
 ## Deploy to GitHub Pages
 
-1. Commit and push the project to the `main` branch of `alisajjad57/Vinyl-Fencing`:
+1. Commit and push the project to the `main` branch of `alisajjad57/vinyl-fencing`:
 
    ```sh
    git add .
@@ -44,4 +44,4 @@ The production site is generated in `dist/`.
    npm run deploy
    ```
 
-This builds the site and publishes `dist/` to the `gh-pages` branch. GitHub Pages serves it at <https://alisajjad57.github.io/Vinyl-Fencing/>.
+This builds the site and publishes `dist/` to the `gh-pages` branch. GitHub Pages serves it at <https://alisajjad57.github.io/vinyl-fencing/>.
